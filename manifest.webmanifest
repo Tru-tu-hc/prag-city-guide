@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Prag City Guide",
+  "short_name": "Prag Guide",
+  "description": "Interaktivni vodič za Prag",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#103a3d",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
