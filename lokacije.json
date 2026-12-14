@@ -1,0 +1,225 @@
+{
+  "version": 3,
+  "places": [
+    {
+      "id": "1",
+      "name": "Jídelna Světozor",
+      "category": "Restaurant",
+      "address": "Vodičkova 39",
+      "lat": 50.08174696103031,
+      "lon": 14.425250952153325,
+      "hours": "10h - 15h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08174696103031%2C14.425250952153325"
+    },
+    {
+      "id": "2",
+      "name": "Mincovna",
+      "category": "Restaurant",
+      "address": "Staroměstské náměstí 930/7",
+      "lat": 50.08831563572603,
+      "lon": 14.42126516149284,
+      "hours": "12h -23h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08831563572603%2C14.42126516149284"
+    },
+    {
+      "id": "3",
+      "name": "Jizerské pekárny",
+      "category": "Bakery",
+      "address": "Dlouhá 928, 110 00 Staré Město, Češka",
+      "lat": 50.08878020739949,
+      "lon": 14.421704522085935,
+      "hours": "Pet: 06:30h – 18h\nSub: 08h - 12h\nNed: closed",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08878020739949%2C14.421704522085935"
+    },
+    {
+      "id": "4",
+      "name": "Lokál Dlouhááá",
+      "category": "Restaurant",
+      "address": "Dlouhá 33",
+      "lat": 50.09070343540473,
+      "lon": 14.425758743129036,
+      "hours": "Pet: 11h - 00h\nSub: 11h - 00h\nNed: 11h - 22h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.09070343540473%2C14.425758743129036"
+    },
+    {
+      "id": "5",
+      "name": "U Kroka",
+      "category": "Restaurant",
+      "address": "Vratislavova 28/12, 128 00 Praha 2, Češka",
+      "lat": 50.06663130157791,
+      "lon": 14.41796320311863,
+      "hours": "11:30h - 23h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.06663130157791%2C14.41796320311863"
+    },
+    {
+      "id": "6",
+      "name": "Hany Bany",
+      "category": "Pub",
+      "address": "Veleslavínova 58, 110 00 Josefov, Češka",
+      "lat": 50.08801923483378,
+      "lon": 14.416193434824871,
+      "hours": "14h - 00h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08801923483378%2C14.416193434824871"
+    },
+    {
+      "id": "7",
+      "name": "Krčma Kaprova",
+      "category": "Restaurant",
+      "address": "Kaprova 49/8, 110 00 Staré Město, Češka",
+      "lat": 50.0882570050456,
+      "lon": 14.417089767474177,
+      "hours": "11h - 23h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.0882570050456%2C14.417089767474177"
+    },
+    {
+      "id": "8",
+      "name": "Automat Matuška",
+      "category": "Pub",
+      "address": "Dejvická 184/4, 160 00 Praha 6, Češka",
+      "lat": 50.09807798762787,
+      "lon": 14.404275095447165,
+      "hours": "12h - 00h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.09807798762787%2C14.404275095447165"
+    },
+    {
+      "id": "9",
+      "name": "Dejvická Nádražka",
+      "category": "Pub",
+      "address": "Václavkova 1, 160 00 Praha 6, Češka",
+      "lat": 50.097285635220274,
+      "lon": 14.399959654613967,
+      "hours": "12h - 00h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.097285635220274%2C14.399959654613967"
+    },
+    {
+      "id": "10",
+      "name": "Čtyřka IV",
+      "category": "Pub",
+      "address": "Bartolomějská 309/13, 110 00 Staré Město, Češka",
+      "lat": 50.083483382804,
+      "lon": 14.418006024447267,
+      "hours": "18h - 03h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.083483382804%2C14.418006024447267"
+    },
+    {
+      "id": "11",
+      "name": "Bistro Quido",
+      "category": "Bistro",
+      "address": "Old Town, 110 00 Prague 1, Češka",
+      "lat": 50.087358489842906,
+      "lon": 14.41717202745131,
+      "hours": "Pet: 09h - 20h\nSub: 11h - 18h\nNed: closed",
+      "note": "Lahudky ili Bistro svuda po Pragu",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.087358489842906%2C14.41717202745131"
+    },
+    {
+      "id": "12",
+      "name": "Vikárka Jidelna kafeteria",
+      "category": "Restaurant",
+      "address": "Vikářská 40, 119 00 Praha 1-Hradčany, Češka",
+      "lat": 50.09103505256234,
+      "lon": 14.3998119125511,
+      "hours": "11:15h - 15h",
+      "note": "Next to Prague Castle",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.09103505256234%2C14.3998119125511"
+    },
+    {
+      "id": "13",
+      "name": "Old Town Square - Jan Hus Monument",
+      "category": "Attraction",
+      "address": "Staroměstské náměstí",
+      "lat": 50.0877,
+      "lon": 14.42115,
+      "hours": "",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08770%2C14.42115"
+    },
+    {
+      "id": "14",
+      "name": "Astronomical Clock",
+      "category": "Attraction",
+      "address": "Old Town Hall",
+      "lat": 50.08702,
+      "lon": 14.42071,
+      "hours": "",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08702%2C14.42071"
+    },
+    {
+      "id": "15",
+      "name": "Charles Bridge",
+      "category": "Attraction",
+      "address": "Karlův most",
+      "lat": 50.0864,
+      "lon": 14.4119,
+      "hours": "",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08640%2C14.41190"
+    },
+    {
+      "id": "16",
+      "name": "Vyšehrad - Rotunda of St Martin",
+      "category": "Attraction",
+      "address": "Vyšehrad",
+      "lat": 50.06366,
+      "lon": 14.42156,
+      "hours": "",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.06366%2C14.42156"
+    },
+    {
+      "id": "17",
+      "name": "Galerie Rudolfinum",
+      "category": "Gallery",
+      "address": "Alšovo nábř. 12, 110 00 Staré Město, Češka",
+      "lat": 50.09020535152168,
+      "lon": 14.415203842758663,
+      "hours": "10h - 18h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.09020535152168%2C14.415203842758663"
+    },
+    {
+      "id": "18",
+      "name": "Signal Space",
+      "category": "Gallery",
+      "address": "Rytířská 406/10, 110 00 Staré Město, Češka",
+      "lat": 50.0842384274172,
+      "lon": 14.421424200648444,
+      "hours": "10h - 20h",
+      "note": "Obavezno otići",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.0842384274172%2C14.421424200648444"
+    },
+    {
+      "id": "19",
+      "name": "Muzeum Iluzivního Umění",
+      "category": "Museum",
+      "address": "Melantrichova 536/2, 110 00 Staré Město, Češka",
+      "lat": 50.08515508178704,
+      "lon": 14.421739102327019,
+      "hours": "09h - 21h",
+      "note": "",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.08515508178704%2C14.421739102327019"
+    },
+    {
+      "id": "20",
+      "name": "Collorado Mansfeld Palace",
+      "category": "Gallery",
+      "address": "Karlova 189/2",
+      "lat": 50.0859891390808,
+      "lon": 14.414549356514149,
+      "hours": "",
+      "note": "Privremeno zatvoreno",
+      "url": "https://www.google.com/maps/search/?api=1&query=50.0859891390808%2C14.414549356514149"
+    }
+  ]
+}
