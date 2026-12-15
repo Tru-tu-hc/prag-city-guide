@@ -1,5 +1,133 @@
 <!doctype html><html lang="bs"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#103a3d"><title>Prag • interaktivni vodič</title><link rel="manifest" href="./manifest.webmanifest"><link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet"><style>
 *{box-sizing:border-box}body{margin:0;font:15px system-ui,-apple-system,'Segoe UI',sans-serif;color:#17343b;background:#f3f6f4}header{background:linear-gradient(120deg,#103139,#11776f);color:white;padding:27px 18px}header>div,main{max-width:1050px;margin:auto}header h1{font-size:clamp(30px,6vw,46px);margin:4px 0}header p{color:#d5eae6;margin:5px 0}.eyebrow{color:#f9d28a;font-size:12px;letter-spacing:2px;font-weight:800}main{padding:12px 14px 60px}.tabs{display:flex;gap:8px;overflow:auto;position:sticky;top:0;background:#f3f6f4;padding:10px 0;z-index:5}button,.btn{border:0;border-radius:12px;padding:11px 13px;min-height:44px;font:inherit;font-weight:700;background:#e0eeeb;color:#115c57;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}button.active,.primary{background:#08736b!important;color:white!important}.secondary{background:#fff;border:1px solid #d7e5e0;color:#17343b}.tabs button{white-space:nowrap}section{display:none}section.show{display:block}.panel,.card{background:#fff;border:1px solid #e0e9e5;border-radius:17px;padding:16px;margin:10px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.card{margin:0;display:flex;flex-direction:column;gap:8px}.card h3{margin:0}.card.place-card{position:relative;overflow:hidden;border-left:6px solid var(--accent);background:linear-gradient(110deg,var(--tint),#fff 67%);box-shadow:0 3px 13px #17343b0a}.card.place-card .pill{background:var(--accent);color:#fff}.card.place-card h3{color:#18343b}.card.place-card:hover{box-shadow:0 7px 22px #17343b16;transform:translateY(-1px)}.card.place-card{transition:box-shadow .18s,transform .18s}.muted{font-size:13px;color:#627b7e;line-height:1.5}.pill{font-size:12px;background:#e5f3ec;color:#08736b;padding:5px 9px;border-radius:20px;align-self:flex-start;font-weight:700}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.row{display:flex;gap:10px;flex-wrap:wrap}.field{display:flex;flex:1;min-width:150px;flex-direction:column;gap:5px;margin:7px 0}label{font-size:13px;font-weight:700}input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #c9d8d4;font:inherit;min-height:44px}textarea{min-height:75px}#map{height:min(65vh,530px);min-height:370px;border-radius:14px;background:#e3eeea}.notice{background:#fff5dc;border-left:4px solid #d9a14b;padding:12px;border-radius:8px;margin-top:10px;font-size:13px}.money{font-size:clamp(24px,6vw,34px);font-weight:850;color:#08736b}.moneygrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.moneygrid .panel{margin:0}a{color:#086e68}.maplibregl-popup-content{border-radius:10px!important}.maplibregl-ctrl-bottom-right{max-width:85%}@media(max-width:600px){main{padding:10px 12px 60px}.tabs{margin:0 -12px;padding:10px 12px}.grid{grid-template-columns:1fr}.panel{padding:13px}}
+/* ========================================
+   ROUTE CARDS - CATEGORY COLORS
+======================================== */
+
+.route-card {
+    --route-color: #64748b;
+    --route-bg: #f8fafc;
+
+    background: linear-gradient(
+        110deg,
+        var(--route-bg),
+        #ffffff 75%
+    );
+
+    border-left: 6px solid var(--route-color);
+    border-radius: 14px;
+
+    padding: 16px;
+    margin: 12px 0;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.route-card h3 {
+    margin: 0 0 10px;
+    color: #17343b;
+}
+
+.route-category {
+    display: inline-block;
+
+    padding: 5px 11px;
+    margin-bottom: 10px;
+
+    border-radius: 20px;
+
+    background: var(--route-color);
+    color: white;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* CATEGORY COLORS */
+
+.route-restaurant {
+    --route-color: #bc6a3c;
+    --route-bg: #fff1e7;
+}
+
+.route-pub {
+    --route-color: #087b78;
+    --route-bg: #e9f8f4;
+}
+
+.route-bistro {
+    --route-color: #7354a5;
+    --route-bg: #f3edff;
+}
+
+.route-bakery {
+    --route-color: #a47718;
+    --route-bg: #fff6db;
+}
+
+.route-attraction {
+    --route-color: #2e6baf;
+    --route-bg: #ebf3ff;
+}
+
+.route-gallery {
+    --route-color: #a0468c;
+    --route-bg: #fceafa;
+}
+
+.route-museum {
+    --route-color: #4b669d;
+    --route-bg: #e9efff;
+}
+
+/* ========================================
+   OPENING HOURS STATUS
+======================================== */
+
+.opening-status {
+    margin-top: 12px;
+    padding: 12px;
+
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.opening-status.open {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.opening-status.closed {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+.opening-status.unknown {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.opening-status strong {
+    display: block;
+    font-size: 15px;
+}
+
+.opening-hours-detail {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.route-distance {
+    color: #52666a;
+    font-size: 13px;
+    margin-top: 8px;
+}
 </style></head><body><header><div><div class="eyebrow">✦ PRAG CITY GUIDE</div><h1>Prag, na svoj način.</h1><p>Mape • konvertor valuta</p></div></header><main><nav class="tabs"><button class="active" data-tab="places">📍 Lokacije</button><button data-tab="mapview">🗺️ Mapa</button><button data-tab="routes">🚶 Rute</button><button data-tab="currency">💱 Valute</button><button data-tab="manage">➕ Dodaj / Podaci</button></nav>
 <section id="places" class="show"><div class="panel row"><div class="field"><label>Pretraga</label><input id="search" placeholder="Naziv, adresa, napomena" type="search"></div><div class="field"><label>Kategorija</label><select id="filter"><option value="all">Sve</option></select></div></div><p class="muted" id="count"></p><div class="notice" id="loadNotice" hidden></div><div class="grid" id="cards"></div></section>
 <section id="mapview"><div class="panel"><h2>🗺️ Mapa lokacija</h2><p class="muted">OpenFreeMap + MapLibre, bez API ključa. Dodirni pin za detalje. Google Maps linkovi su uvijek dostupni u listi lokacija.</p><div id="map"></div><div id="mapError" class="notice" hidden>Mapa nije dostupna (mreža, preglednik ili servis). Sve lokacije možeš otvoriti preko Google Maps linkova ispod.</div><div class="row" style="margin-top:12px"><button id="fit">Prikaži sve pinove</button><button class="secondary" data-tab="places">Lista lokacija</button></div><div id="mapLinks" class="grid" style="margin-top:14px"></div></div></section>
@@ -19,7 +147,503 @@ function openingCheck(p,day,arrival,visit){let text=String(p.hours||'').trim();i
 function updateRoutePlaces(){const sel=el('routeStartPlace');if(!sel)return;const previous=sel.value;sel.innerHTML='<option value="">Ručno unesene koordinate</option>'+all().filter(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lon)).map(p=>'<option value="'+esc(p.id)+'">'+esc(p.name)+'</option>').join('');sel.value=[...sel.options].some(x=>x.value===previous)?previous:''}
 function initRoute(){const today=new Date();el('routeDate').value=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');el('routeStartPlace').onchange=()=>{let p=all().find(x=>x.id===el('routeStartPlace').value);if(p){el('routeLat').value=p.lat;el('routeLon').value=p.lon}};el('routeGeocode').onclick=async()=>{const q=el('routeAddress').value.trim();if(q.length<5){alert('Unesi konkretnu adresu u Pragu.');return}const b=el('routeGeocode');b.disabled=true;el('routeStatus').textContent='Tražim adresu…';try{const url='https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=cz&q='+encodeURIComponent(q);const res=await fetch(url);if(!res.ok)throw Error('HTTP '+res.status);const hits=await res.json();if(!hits.length)throw Error('Adresa nije pronađena');el('routeLat').value=hits[0].lat;el('routeLon').value=hits[0].lon;el('routeStartPlace').value='';el('routeStatus').textContent='Pronađeno: '+hits[0].display_name+' (© OpenStreetMap / Nominatim)'}catch(e){el('routeStatus').textContent='Geokodiranje nije uspjelo: '+e.message+'. Unesi koordinate ručno.'}finally{b.disabled=false}};
 el('routePlan').onclick=planRoute;el('routeShowMap').onclick=()=>{if(!plannedRoute){planRoute();if(!plannedRoute)return}show('mapview');setTimeout(drawRoute,350)}}
-function planRoute(){if(!all().length){el('routeStatus').textContent='Nije učitana nijedna lokacija iz lokacije.json. Provjeri GitHub datoteku ili je učitaj ručno kroz Dodaj / Podaci → Učitaj JSON.';return}let lat=Number(el('routeLat').value.replace(',','.')),lon=Number(el('routeLon').value.replace(',','.')),speed=Number(el('routeSpeed').value.replace(',','.')),count=Number(el('routeCount').value);if(!el('routeLat').value||!el('routeLon').value||!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180||!Number.isFinite(speed)||speed<2||speed>7){alert('Provjeri koordinate i brzinu hodanja.');return}count=Math.max(2,Math.min(20,Math.round(count)||7));const date=new Date(el('routeDate').value+'T12:00:00');if(!Number.isFinite(date.getTime())){alert('Odaberi datum.');return}const day=date.getDay(),t=el('routeTime').value.split(':').map(Number);if(t.length!==2||t.some(x=>!Number.isFinite(x))){alert('Odaberi vrijeme polaska.');return}let elapsed=t[0]*60+t[1],start={lat,lon},cur=start,stops=[],total=0,walking=0,used=new Set(),mode=el('routeMode').value;const pool=all().filter(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lon)&&routeDistance(start,p)<35);if(!pool.length){el('routeStatus').textContent='Učitano '+all().length+' lokacija, ali nijedna nema validne koordinate unutar 35 km. Provjeri početne koordinate i JSON.';return}for(let i=0;i<Math.min(count,pool.length);i++){let choices=pool.filter(p=>!used.has(p.id));let ranked=choices.map(p=>{let direct=routeDistance(cur,p),mins=routeMinutes(direct,speed),visit=routeType(p)==='break'?45:35,opening=openingCheck(p,day,elapsed+mins,visit);let score=direct; if(mode==='balanced'){let last=stops.at(-1),breaks=stops.filter(x=>routeType(x.place)==='break').length;if(last&&routeType(last.place)==='break'&&routeType(p)==='break')score+=15;if(i<2&&routeType(p)==='break')score+=3;if(i>=2&&breaks===0&&routeType(p)==='break')score-=1.2;if(i>=4&&breaks<2&&routeType(p)==='break')score-=0.8}if(opening.includes('Zatvoreno')||opening.includes('Izvan'))score+=8;return {p,direct,mins,visit,opening,score}}).sort((a,b)=>a.score-b.score);let chosen=ranked[0];if(!chosen)break;used.add(chosen.p.id);elapsed+=chosen.mins;walking+=chosen.mins;total+=chosen.direct*1.3;let arrival=elapsed;elapsed+=chosen.visit;stops.push({place:chosen.p,km:chosen.direct*1.3,walk:chosen.mins,arrival,visit:chosen.visit,opening:chosen.opening});cur=chosen.p}plannedRoute={start,stops,km:total,walking,finish:elapsed};el('routeStatus').textContent=mode==='near'?'Redoslijed: najbliža sljedeća lokacija (uz penalizaciju zatvorenih mjesta).':'Redoslijed: geografska blizina + izmjena sadržaja + okvirno radno vrijeme.';el('routeSummary').innerHTML='<div class="panel"><b>Ukupno: '+(total<1?Math.round(total*1000)+' m':total.toFixed(2)+' km')+'</b> • hodanje oko '+walking+' min • obilazak i pauze '+(elapsed-(t[0]*60+t[1])-walking)+' min • završetak oko '+routeFmt(elapsed%1440)+'</div>';el('routeStops').innerHTML=stops.map((x,i)=>'<div class="card" style="margin:10px 0;border-left:5px solid #08736b"><strong>'+(i+1)+'. '+esc(x.place.name)+'</strong><span class="pill">'+esc(x.place.category)+'</span><div class="muted">Dolazak '+routeFmt(x.arrival%1440)+' • '+(x.km<1?Math.round(x.km*1000)+' m':x.km.toFixed(2)+' km')+' od prethodne tačke • '+x.walk+' min hoda • boravak '+x.visit+' min</div><div class="muted">'+esc(x.opening)+'</div><a href="'+esc(gmap(x.place))+'" target="_blank" rel="noopener">↗ Google Maps</a></div>').join('');drawRoute()}
+/* ========================================
+   OPENING HOURS - PRAGUE LOCAL TIME
+======================================== */
+
+const PRAGUE_TIMEZONE = "Europe/Prague";
+
+const DAY_NAMES = [
+    "Ned",
+    "Pon",
+    "Uto",
+    "Sri",
+    "Čet",
+    "Pet",
+    "Sub"
+];
+
+function getPragueNow() {
+
+    const formatter = new Intl.DateTimeFormat("en-GB", {
+        timeZone: PRAGUE_TIMEZONE,
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        hourCycle: "h23"
+    });
+
+    const parts = formatter.formatToParts(new Date());
+
+    const values = {};
+
+    parts.forEach(part => {
+        values[part.type] = part.value;
+    });
+
+    const days = {
+        Sun: 0,
+        Mon: 1,
+        Tue: 2,
+        Wed: 3,
+        Thu: 4,
+        Fri: 5,
+        Sat: 6
+    };
+
+    return {
+        day: days[values.weekday],
+        minutes:
+            Number(values.hour) * 60 +
+            Number(values.minute)
+    };
+}
+
+
+/* ========================================
+   PARSE TIME
+======================================== */
+
+function parseOpeningTime(value) {
+
+    const match = String(value).trim().match(
+        /^(\d{1,2})(?::(\d{2}))?\s*h?$/i
+    );
+
+    if (!match) {
+        return null;
+    }
+
+    const hour = Number(match[1]);
+    const minute = Number(match[2] || 0);
+
+    if (
+        hour > 24 ||
+        minute > 59 ||
+        (hour === 24 && minute !== 0)
+    ) {
+        return null;
+    }
+
+    return hour * 60 + minute;
+}
+
+
+/* ========================================
+   FORMAT TIME
+======================================== */
+
+function formatOpeningTime(minutes) {
+
+    const normalized = minutes % 1440;
+
+    const hours = Math.floor(normalized / 60);
+    const mins = normalized % 60;
+
+    return (
+        String(hours).padStart(2, "0") +
+        ":" +
+        String(mins).padStart(2, "0")
+    );
+}
+
+
+/* ========================================
+   FORMAT REMAINING TIME
+======================================== */
+
+function formatRemainingTime(minutes) {
+
+    const hours = Math.floor(minutes / 60);
+    const mins = minutes % 60;
+
+    if (hours > 0) {
+
+        return `${hours} h ${mins} min`;
+
+    }
+
+    return `${mins} min`;
+}
+
+
+/* ========================================
+   PARSE OPENING HOURS
+======================================== */
+
+function parseOpeningHours(hoursText) {
+
+    if (!hoursText || !hoursText.trim()) {
+        return null;
+    }
+
+    const text = hoursText.trim();
+
+    const result = {
+        weekly: {},
+        defaultHours: null
+    };
+
+    const dayPattern =
+        /(Pon|Uto|Sri|Čet|Pet|Sub|Ned)\s*:/gi;
+
+    const matches = [...text.matchAll(dayPattern)];
+
+    function parseRange(value) {
+
+        if (/closed|zatvoreno/i.test(value)) {
+            return {
+                closed: true
+            };
+        }
+
+        const timePattern =
+            /(\d{1,2}(?::\d{2})?\s*h?)/gi;
+
+        const times = [...value.matchAll(timePattern)]
+            .map(match => parseOpeningTime(match[1]))
+            .filter(value => value !== null);
+
+        if (times.length < 2) {
+            return null;
+        }
+
+        return {
+            open: times[0],
+            close: times[1],
+            closed: false
+        };
+    }
+
+    if (matches.length === 0) {
+
+        result.defaultHours = parseRange(text);
+
+        return result;
+    }
+
+    for (let i = 0; i < matches.length; i++) {
+
+        const match = matches[i];
+
+        const day = match[1];
+
+        const start =
+            match.index + match[0].length;
+
+        const end =
+            i + 1 < matches.length
+                ? matches[i + 1].index
+                : text.length;
+
+        const value = text.slice(start, end);
+
+        result.weekly[day] = parseRange(value);
+    }
+
+    return result;
+}
+
+
+/* ========================================
+   GET HOURS FOR DAY
+======================================== */
+
+function getHoursForDay(parsed, day) {
+
+    if (!parsed) {
+        return null;
+    }
+
+    if (parsed.defaultHours) {
+        return parsed.defaultHours;
+    }
+
+    return parsed.weekly[DAY_NAMES[day]] || null;
+}
+
+
+/* ========================================
+   CURRENT OPENING STATUS
+======================================== */
+
+function getOpeningStatus(place) {
+
+    const parsed = parseOpeningHours(place.hours);
+
+    if (!parsed) {
+
+        return {
+            status: "unknown",
+            title: "Radno vrijeme nije poznato",
+            detail: ""
+        };
+    }
+
+    const now = getPragueNow();
+
+    const today = getHoursForDay(parsed, now.day);
+
+    const yesterday = getHoursForDay(
+        parsed,
+        (now.day + 6) % 7
+    );
+
+    const current = now.minutes;
+
+    /*
+       First check whether yesterday's opening
+       hours continue past midnight.
+    */
+
+    if (
+        yesterday &&
+        !yesterday.closed &&
+        yesterday.close <= yesterday.open
+    ) {
+
+        const closingTime = yesterday.close;
+
+        if (current < closingTime) {
+
+            return {
+                status: "open",
+                title:
+                    "Otvoreno još " +
+                    formatRemainingTime(
+                        closingTime - current
+                    ),
+                detail:
+                    "Radno vrijeme: " +
+                    formatOpeningTime(yesterday.open) +
+                    " – " +
+                    formatOpeningTime(yesterday.close)
+            };
+        }
+    }
+
+    if (!today) {
+
+        return {
+            status: "unknown",
+            title: "Radno vrijeme nije poznato",
+            detail: "Nema rasporeda za današnji dan"
+        };
+    }
+
+    if (today.closed) {
+
+        return {
+            status: "closed",
+            title: "Zatvoreno",
+            detail: "Objekat danas ne radi"
+        };
+    }
+
+    let opening = today.open;
+    let closing = today.close;
+
+    /*
+       Handle businesses closing after midnight.
+    */
+
+    if (closing <= opening) {
+        closing += 1440;
+    }
+
+    if (
+        current >= opening &&
+        current < closing
+    ) {
+
+        const remaining = closing - current;
+
+        return {
+            status: "open",
+            title:
+                "Otvoreno još " +
+                formatRemainingTime(remaining),
+
+            detail:
+                "Radno vrijeme: " +
+                formatOpeningTime(opening) +
+                " – " +
+                formatOpeningTime(closing)
+        };
+    }
+
+    return {
+        status: "closed",
+        title: "Zatvoreno",
+        detail:
+            "Radno vrijeme: " +
+            formatOpeningTime(opening) +
+            " – " +
+            formatOpeningTime(closing)
+    };
+}
+function planRoute(){if(!all().length){el('routeStatus').textContent='Nije učitana nijedna lokacija iz lokacije.json. Provjeri GitHub datoteku ili je učitaj ručno kroz Dodaj / Podaci → Učitaj JSON.';return}let lat=Number(el('routeLat').value.replace(',','.')),lon=Number(el('routeLon').value.replace(',','.')),speed=Number(el('routeSpeed').value.replace(',','.')),count=Number(el('routeCount').value);if(!el('routeLat').value||!el('routeLon').value||!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180||!Number.isFinite(speed)||speed<2||speed>7){alert('Provjeri koordinate i brzinu hodanja.');return}count=Math.max(2,Math.min(20,Math.round(count)||7));const date=new Date(el('routeDate').value+'T12:00:00');if(!Number.isFinite(date.getTime())){alert('Odaberi datum.');return}const day=date.getDay(),t=el('routeTime').value.split(':').map(Number);if(t.length!==2||t.some(x=>!Number.isFinite(x))){alert('Odaberi vrijeme polaska.');return}let elapsed=t[0]*60+t[1],start={lat,lon},cur=start,stops=[],total=0,walking=0,used=new Set(),mode=el('routeMode').value;const pool=all().filter(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lon)&&routeDistance(start,p)<35);if(!pool.length){el('routeStatus').textContent='Učitano '+all().length+' lokacija, ali nijedna nema validne koordinate unutar 35 km. Provjeri početne koordinate i JSON.';return}for(let i=0;i<Math.min(count,pool.length);i++){let choices=pool.filter(p=>!used.has(p.id));let ranked=choices.map(p=>{let direct=routeDistance(cur,p),mins=routeMinutes(direct,speed),visit=routeType(p)==='break'?45:35,opening=openingCheck(p,day,elapsed+mins,visit);let score=direct; if(mode==='balanced'){let last=stops.at(-1),breaks=stops.filter(x=>routeType(x.place)==='break').length;if(last&&routeType(last.place)==='break'&&routeType(p)==='break')score+=15;if(i<2&&routeType(p)==='break')score+=3;if(i>=2&&breaks===0&&routeType(p)==='break')score-=1.2;if(i>=4&&breaks<2&&routeType(p)==='break')score-=0.8}if(opening.includes('Zatvoreno')||opening.includes('Izvan'))score+=8;return {p,direct,mins,visit,opening,score}}).sort((a,b)=>a.score-b.score);let chosen=ranked[0];if(!chosen)break;used.add(chosen.p.id);elapsed+=chosen.mins;walking+=chosen.mins;total+=chosen.direct*1.3;let arrival=elapsed;elapsed+=chosen.visit;stops.push({place:chosen.p,km:chosen.direct*1.3,walk:chosen.mins,arrival,visit:chosen.visit,opening:chosen.opening});cur=chosen.p}plannedRoute={start,stops,km:total,walking,finish:elapsed};el('routeStatus').textContent=mode==='near'?'Redoslijed: najbliža sljedeća lokacija (uz penalizaciju zatvorenih mjesta).':'Redoslijed: geografska blizina + izmjena sadržaja + okvirno radno vrijeme.';el('routeSummary').innerHTML='<div class="panel"><b>Ukupno: '+(total<1?Math.round(total*1000)+' m':total.toFixed(2)+' km')+'</b> • hodanje oko '+walking+' min • obilazak i pauze '+(elapsed-(t[0]*60+t[1])-walking)+' min • završetak oko '+routeFmt(elapsed%1440)+'</div>';el('routeStops').innerHTML = stops.map((stop, index) => {
+
+    const place = stop.place;
+
+    const category = String(
+        place.category || "Other"
+    ).toLowerCase();
+
+    const opening = getOpeningStatus(place);
+
+    const distance =
+        stop.km < 1
+            ? Math.round(stop.km * 1000) + " m"
+            : stop.km.toFixed(2) + " km";
+
+    return `
+        <article class="route-card route-${category}">
+
+            <span class="route-category">
+                ${esc(place.category)}
+            </span>
+
+            <h3>
+                ${index + 1}. ${esc(place.name)}
+            </h3>
+
+            <div class="route-distance">
+
+                📍 Udaljenost: ${distance}
+
+                <br>
+
+                🚶 Hodanje: ${stop.walk} min
+
+                <br>
+
+                🕒 Planirani dolazak:
+                ${routeFmt(stop.arrival % 1440)}
+
+                <br>
+
+                ⏱️ Predviđeni boravak:
+                ${stop.visit} min
+
+            </div>
+
+            <div class="opening-status ${opening.status}">
+
+                <strong class="opening-title">
+                    ${esc(opening.title)}
+                </strong>
+
+                <span class="opening-hours-detail">
+                    ${esc(opening.detail)}
+                </span>
+
+            </div>
+
+            <div class="opening-hours-detail">
+                Status u vrijeme planiranog dolaska:
+                ${esc(stop.opening)}
+            </div>
+
+            <div class="actions" style="margin-top:14px">
+
+                <a
+                    class="btn primary"
+                    href="${esc(gmap(place))}"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    ↗ Google Maps
+                </a>
+
+            </div>
+
+        </article>
+    `;
+
+}).join('');
+drawRoute()}
 function drawRoute(){if(!mapReady||!plannedRoute)return;if(routeLine){routeLine.remove();routeLine=null}routeMarkers.forEach(x=>x.remove());routeMarkers=[];let coords=[[plannedRoute.start.lon,plannedRoute.start.lat],...plannedRoute.stops.map(x=>[x.place.lon,x.place.lat])];if(coords.length>1){const src='planned-route',layer='planned-route-line';if(map.getLayer(layer))map.removeLayer(layer);if(map.getSource(src))map.removeSource(src);map.addSource(src,{type:'geojson',data:{type:'Feature',geometry:{type:'LineString',coordinates:coords}}});map.addLayer({id:layer,type:'line',source:src,paint:{'line-color':'#c04e85','line-width':4,'line-dasharray':[2,1]}});let bounds=new maplibregl.LngLatBounds();coords.forEach(x=>bounds.extend(x));map.fitBounds(bounds,{padding:55,maxZoom:15})}}
 
-loadInitialPlaces();update();initRoute();if('serviceWorker' in navigator && location.protocol==='https:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(console.warn));}</script><script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" onload="if(document.getElementById('mapview').classList.contains('show'))initMap()"></script></body></html>
+loadInitialPlaces();update();initRoute();if('serviceWorker' in navigator && location.protocol==='https:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(console.warn));}</script><script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" onload="if(document.getElementById('mapview').classList.contains('show'))initMap()">
+/* ========================================
+   LIVE OPENING HOURS REFRESH
+======================================== */
+
+function refreshOpeningStatuses() {
+
+    if (!plannedRoute || !plannedRoute.stops) {
+        return;
+    }
+
+    const cards = document.querySelectorAll(
+        "#routeStops .route-card"
+    );
+
+    plannedRoute.stops.forEach((stop, index) => {
+
+        const card = cards[index];
+
+        if (!card) {
+            return;
+        }
+
+        const opening = getOpeningStatus(
+            stop.place
+        );
+
+        const statusElement = card.querySelector(
+            ".opening-status"
+        );
+
+        const titleElement = card.querySelector(
+            ".opening-title"
+        );
+
+        const detailElement = card.querySelector(
+            ".opening-hours-detail"
+        );
+
+        if (!statusElement) {
+            return;
+        }
+
+        statusElement.className =
+            "opening-status " + opening.status;
+
+        if (titleElement) {
+            titleElement.textContent = opening.title;
+        }
+
+        if (detailElement) {
+            detailElement.textContent = opening.detail;
+        }
+
+    });
+}
+
+/*
+   Refresh every 60 seconds.
+*/
+
+setInterval(
+    refreshOpeningStatuses,
+    60000
+);
+
+/*
+   Refresh immediately when the user
+   returns to the application.
+*/
+
+document.addEventListener(
+    "visibilitychange",
+    () => {
+
+        if (!document.hidden) {
+            refreshOpeningStatuses();
+        }
+
+    }
+);
+</script></body></html>
