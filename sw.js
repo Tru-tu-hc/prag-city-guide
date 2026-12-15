@@ -1,5 +1,5 @@
 /* Prag City Guide - offline shell + fresh location data */
-const CACHE = 'prag-city-guide-v1';
+const CACHE = 'prag-city-guide-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const DATA = './lokacije.json';
 self.addEventListener('install', event => {
